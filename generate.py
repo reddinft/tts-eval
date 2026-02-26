@@ -35,14 +35,26 @@ def generate_macos_say(text: str, output_path: Path, model_cfg: dict) -> dict:
     # say outputs AIFF by default; convert to WAV-like format
     aiff_path = output_path.with_suffix(".aiff")
     start = time.time()
-    subprocess.run(
-        ["say", "-o", str(aiff_path), "--data-format=LEF32@22050", text],
-        check=True,
+    # Use simpler format that works without display session
+    result = subprocess.run(
+        ["say", "-o", str(aiff_path), text],
         capture_output=True,
     )
+    if result.returncode != 0:
+        # Fallback: try with explicit voice
+        result = subprocess.run(
+            ["say", "-v", "Samantha", "-o", str(aiff_path), text],
+            capture_output=True,
+        )
+        if result.returncode != 0:
+            raise RuntimeError(f"say failed: {result.stderr.decode()}")
     latency_ms = (time.time() - start) * 1000
-    # Rename to .wav (say with LEF32 produces raw PCM in AIFF container)
-    aiff_path.rename(output_path)
+    # Convert AIFF to WAV using afconvert
+    subprocess.run(
+        ["afconvert", "-f", "WAVE", "-d", "LEI16@22050", str(aiff_path), str(output_path)],
+        check=True, capture_output=True,
+    )
+    aiff_path.unlink(missing_ok=True)
     return {"latency_ms": latency_ms, "cost": 0.0}
 
 
