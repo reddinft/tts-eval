@@ -1,0 +1,16 @@
+{
+  "model_id": "macos_say",
+  "prompt_id": "p06",
+  "reference": "The probability that qwen2.5 will be promoted is approximately 97.8 percent.",
+  "hypothesis": "The probability that QIN 2.5 will be promoted is approximately 97.8%.",
+  "wer": 0.3636,
+  "cer": 0.1447,
+  "wer_score": 0.6364,
+  "cer_score": 0.8553,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 0.8256,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 2476.3,
+  "cost_usd": 0.0
+}

@@ -1,0 +1,16 @@
+{
+  "model_id": "openai_tts1_hd",
+  "prompt_id": "p02",
+  "reference": "She sells sea shells by the sea shore, but the shells she sells are surely seashells.",
+  "hypothesis": "She sells seashells by the seashore, but the shells she sells are surely seashells.",
+  "wer": 0.25,
+  "cer": 0.0235,
+  "wer_score": 0.75,
+  "cer_score": 0.9765,
+  "latency_score": 1.0,
+  "cost_score": 0.745,
+  "weighted_total": 0.857,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 873.3,
+  "cost_usd": 0.00255
+}

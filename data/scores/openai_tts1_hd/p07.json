@@ -1,0 +1,16 @@
+{
+  "model_id": "openai_tts1_hd",
+  "prompt_id": "p07",
+  "reference": "Please confirm: delete all 47 files from the staging environment. This cannot be undone.",
+  "hypothesis": "Please confirm delete all 47 files from the staging environment. This cannot be undone.",
+  "wer": 0.0714,
+  "cer": 0.0114,
+  "wer_score": 0.9286,
+  "cer_score": 0.9886,
+  "latency_score": 1.0,
+  "cost_score": 0.736,
+  "weighted_total": 0.9296,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 1937.7,
+  "cost_usd": 0.00264
+}

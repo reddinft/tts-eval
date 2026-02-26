@@ -1,0 +1,16 @@
+{
+  "model_id": "macos_say",
+  "prompt_id": "p02",
+  "reference": "She sells sea shells by the sea shore, but the shells she sells are surely seashells.",
+  "hypothesis": "She sells seashells by the sea shore, but the shells she sells are surely seashells.",
+  "wer": 0.125,
+  "cer": 0.0118,
+  "wer_score": 0.875,
+  "cer_score": 0.9882,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 0.9476,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 3043.4,
+  "cost_usd": 0.0
+}

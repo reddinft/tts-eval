@@ -1,0 +1,16 @@
+{
+  "model_id": "macos_say",
+  "prompt_id": "p01",
+  "reference": "The quick brown fox jumps over the lazy dog.",
+  "hypothesis": "The quick brown fox jumps over the lazy dog.",
+  "wer": 0.0,
+  "cer": 0.0,
+  "wer_score": 1.0,
+  "cer_score": 1.0,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 1.0,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 2544.9,
+  "cost_usd": 0.0
+}

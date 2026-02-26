@@ -1,0 +1,16 @@
+{
+  "model_id": "macos_say",
+  "prompt_id": "p08",
+  "reference": "Authentication failed. Invalid credentials. Please try again or reset your password.",
+  "hypothesis": "Authentication failed, invalid credentials. Please try again or reset your password.",
+  "wer": 0.0909,
+  "cer": 0.0119,
+  "wer_score": 0.9091,
+  "cer_score": 0.9881,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 0.9613,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 805.9,
+  "cost_usd": 0.0
+}

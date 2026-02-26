@@ -1,6 +1,4 @@
 data/audio/
-data/scores/
 __pycache__/
 *.pyc
 .env
-data/audio/

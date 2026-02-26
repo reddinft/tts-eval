@@ -1,0 +1,16 @@
+{
+  "model_id": "openai_tts1_hd",
+  "prompt_id": "p10",
+  "reference": "Sprint 13 complete: 6 tasks finished, 177 tests passing, 4 ClawHub skills published.",
+  "hypothesis": "Sprint 13 complete. Six tasks finished, 177 tests passing, four CLAW Hub skills published.",
+  "wer": 0.3846,
+  "cer": 0.1071,
+  "wer_score": 0.6154,
+  "cer_score": 0.8929,
+  "latency_score": 1.0,
+  "cost_score": 0.748,
+  "weighted_total": 0.7869,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 2161.0,
+  "cost_usd": 0.00252
+}

@@ -1,0 +1,16 @@
+{
+  "model_id": "macos_say",
+  "prompt_id": "p05",
+  "reference": "Welcome back! You have 3 unread messages and 2 upcoming events.",
+  "hypothesis": "Welcome back! You have three unread messages and two upcoming events.",
+  "wer": 0.1818,
+  "cer": 0.127,
+  "wer_score": 0.8182,
+  "cer_score": 0.873,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 0.9019,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 1259.2,
+  "cost_usd": 0.0
+}

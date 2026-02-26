@@ -1,0 +1,16 @@
+{
+  "model_id": "openai_tts1_hd",
+  "prompt_id": "p03",
+  "reference": "In 2026, our hybrid AI system processed 642 scored runs across 7 task types.",
+  "hypothesis": "In 2026, our hybrid AI system processed 642 scored runs across seven task types.",
+  "wer": 0.0714,
+  "cer": 0.0658,
+  "wer_score": 0.9286,
+  "cer_score": 0.9342,
+  "latency_score": 1.0,
+  "cost_score": 0.772,
+  "weighted_total": 0.9241,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 1920.8,
+  "cost_usd": 0.00228
+}

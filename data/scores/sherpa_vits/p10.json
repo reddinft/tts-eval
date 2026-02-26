@@ -1,0 +1,16 @@
+{
+  "model_id": "sherpa_vits",
+  "prompt_id": "p10",
+  "reference": "Sprint 13 complete: 6 tasks finished, 177 tests passing, 4 ClawHub skills published.",
+  "hypothesis": "Sprint 13 complete. Six tests finished. 177 tests passing. Foreclaw Hub skills published.",
+  "wer": 0.5385,
+  "cer": 0.1548,
+  "wer_score": 0.4615,
+  "cer_score": 0.8452,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 0.7537,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 1093.4,
+  "cost_usd": 0.0
+}

@@ -1,0 +1,16 @@
+{
+  "model_id": "openai_tts1",
+  "prompt_id": "p05",
+  "reference": "Welcome back! You have 3 unread messages and 2 upcoming events.",
+  "hypothesis": "Welcome back! You have three unread messages and two upcoming events.",
+  "wer": 0.1818,
+  "cer": 0.127,
+  "wer_score": 0.8182,
+  "cer_score": 0.873,
+  "latency_score": 1.0,
+  "cost_score": 0.9055,
+  "weighted_total": 0.8877,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 1731.3,
+  "cost_usd": 0.000945
+}

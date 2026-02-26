@@ -1,0 +1,16 @@
+{
+  "model_id": "openai_tts1",
+  "prompt_id": "p01",
+  "reference": "The quick brown fox jumps over the lazy dog.",
+  "hypothesis": "The quick brown fox jumps over the lazy dog.",
+  "wer": 0.0,
+  "cer": 0.0,
+  "wer_score": 1.0,
+  "cer_score": 1.0,
+  "latency_score": 1.0,
+  "cost_score": 0.934,
+  "weighted_total": 0.9901,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 1538.1,
+  "cost_usd": 0.00066
+}

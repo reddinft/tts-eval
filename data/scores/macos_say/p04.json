@@ -1,0 +1,16 @@
+{
+  "model_id": "macos_say",
+  "prompt_id": "p04",
+  "reference": "Error: connection refused on port 8765. Please check the control plane is running.",
+  "hypothesis": "Error, connection refused on port 8,765. Please check the control plane is running.",
+  "wer": 0.1538,
+  "cer": 0.0244,
+  "wer_score": 0.8462,
+  "cer_score": 0.9756,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 0.9336,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 2026.1,
+  "cost_usd": 0.0
+}

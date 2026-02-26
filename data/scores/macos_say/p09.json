@@ -1,0 +1,16 @@
+{
+  "model_id": "macos_say",
+  "prompt_id": "p09",
+  "reference": "Good morning! It's 8:15 AM on Thursday, February 26th. Your Mac Mini has been running for 31 days.",
+  "hypothesis": "Good morning, it's 8.15 a.m. on Thursday, February 26th. Your Mac mini has been running for 31 days.",
+  "wer": 0.1667,
+  "cer": 0.0408,
+  "wer_score": 0.8333,
+  "cer_score": 0.9592,
+  "latency_score": 1.0,
+  "cost_score": 1.0,
+  "weighted_total": 0.9252,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 1402.9,
+  "cost_usd": 0.0
+}

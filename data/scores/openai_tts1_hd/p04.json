@@ -1,0 +1,16 @@
+{
+  "model_id": "openai_tts1_hd",
+  "prompt_id": "p04",
+  "reference": "Error: connection refused on port 8765. Please check the control plane is running.",
+  "hypothesis": "Error, connection refused on port 8765. Please check the control plane is running.",
+  "wer": 0.0769,
+  "cer": 0.0122,
+  "wer_score": 0.9231,
+  "cer_score": 0.9878,
+  "latency_score": 1.0,
+  "cost_score": 0.754,
+  "weighted_total": 0.9299,
+  "gen_latency_ms": 0,
+  "transcribe_latency_ms": 926.4,
+  "cost_usd": 0.00246
+}
