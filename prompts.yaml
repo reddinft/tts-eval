@@ -1,0 +1,31 @@
+prompts:
+  - id: p01
+    text: "The quick brown fox jumps over the lazy dog."
+    category: pangram
+  - id: p02
+    text: "She sells sea shells by the sea shore, but the shells she sells are surely seashells."
+    category: tongue_twister
+  - id: p03
+    text: "In 2026, our hybrid AI system processed 642 scored runs across 7 task types."
+    category: technical_numbers
+  - id: p04
+    text: "Error: connection refused on port 8765. Please check the control plane is running."
+    category: technical_error
+  - id: p05
+    text: "Welcome back! You have 3 unread messages and 2 upcoming events."
+    category: notification
+  - id: p06
+    text: "The probability that qwen2.5 will be promoted is approximately 97.8 percent."
+    category: statistics
+  - id: p07
+    text: "Please confirm: delete all 47 files from the staging environment. This cannot be undone."
+    category: confirmation
+  - id: p08
+    text: "Authentication failed. Invalid credentials. Please try again or reset your password."
+    category: error_message
+  - id: p09
+    text: "Good morning! It's 8:15 AM on Thursday, February 26th. Your Mac Mini has been running for 31 days."
+    category: greeting_time
+  - id: p10
+    text: "Sprint 13 complete: 6 tasks finished, 177 tests passing, 4 ClawHub skills published."
+    category: status_update

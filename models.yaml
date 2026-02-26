@@ -1,0 +1,38 @@
+models:
+  - id: macos_say
+    name: macOS say (baseline)
+    provider: local
+    command: "say -o {output} --data-format=LEF32@22050 {text}"
+    cost_per_char: 0.0
+    enabled: true
+
+  - id: openai_tts1
+    name: OpenAI TTS-1
+    provider: openai
+    model: tts-1
+    voice: nova
+    cost_per_char: 0.000015
+    enabled: true
+
+  - id: openai_tts1_hd
+    name: OpenAI TTS-1-HD
+    provider: openai
+    model: tts-1-hd
+    voice: nova
+    cost_per_char: 0.000030
+    enabled: true
+
+  - id: sherpa_vits
+    name: sherpa-onnx VITS (offline)
+    provider: sherpa_onnx
+    runtime_dir: ~/.openclaw/sherpa-onnx/runtime
+    model_dir: ~/.openclaw/sherpa-onnx/models/vits-piper-en_US-lessac-high
+    cost_per_char: 0.0
+    enabled: true
+
+  - id: elevenlabs
+    name: ElevenLabs
+    provider: elevenlabs
+    voice_id: "21m00Tcm4TlvDq8ikWAM"  # Rachel
+    cost_per_char: 0.000030
+    enabled: false  # blocked: needs ELEVENLABS_API_KEY in 1Password
